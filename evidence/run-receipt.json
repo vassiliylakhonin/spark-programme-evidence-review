@@ -1,0 +1,193 @@
+{
+  "model": [
+    {
+      "id": "spark-x2.6-1.7b",
+      "name": "Spark-X2.6-1.7B",
+      "contextWindow": 16384
+    }
+  ],
+  "finished": [
+    {
+      "status": "completed",
+      "sequence": 301
+    }
+  ],
+  "tools": [
+    {
+      "tool": "ls",
+      "status": "failed",
+      "sequence": 32,
+      "result": "denied by scoped local driver"
+    },
+    {
+      "tool": "skills_load",
+      "status": "completed",
+      "sequence": 33,
+      "result": "review skill active"
+    },
+    {
+      "tool": "read",
+      "status": "failed",
+      "sequence": 54,
+      "result": "denied by scoped local driver"
+    },
+    {
+      "tool": "skills_op_evidence_review_build",
+      "status": "completed",
+      "sequence": 173,
+      "arguments": {
+        "source": "claims.csv",
+        "output": "evidence-review.xlsx",
+        "labels": {
+          "A01": "MATCH",
+          "A02": "MISMATCH",
+          "A03": "MISSING",
+          "A04": "CONFLICT"
+        }
+      },
+      "result": {
+        "artifact": "evidence-review.xlsx"
+      }
+    },
+    {
+      "tool": "ls",
+      "status": "failed",
+      "sequence": 191,
+      "result": "denied by scoped local driver"
+    },
+    {
+      "tool": "artifact",
+      "status": "completed",
+      "sequence": 223,
+      "result": {
+        "published_locally": [
+          {
+            "path": "evidence-review.xlsx",
+            "size": 6235
+          }
+        ]
+      }
+    }
+  ],
+  "permissions": [
+    {
+      "sequence": 30,
+      "kind": "permission",
+      "decision_scope": "generic tool denied",
+      "operation": null,
+      "tool": null,
+      "targets": []
+    },
+    {
+      "sequence": 52,
+      "kind": "permission",
+      "decision_scope": "generic tool denied",
+      "operation": null,
+      "tool": null,
+      "targets": []
+    },
+    {
+      "sequence": 169,
+      "kind": "permission",
+      "decision_scope": "exact skill file",
+      "operation": "build",
+      "tool": "read",
+      "targets": [
+        "claims.csv"
+      ]
+    },
+    {
+      "sequence": 171,
+      "kind": "permission",
+      "decision_scope": "exact skill file",
+      "operation": "build",
+      "tool": "write",
+      "targets": [
+        "evidence-review.xlsx"
+      ]
+    },
+    {
+      "sequence": 189,
+      "kind": "permission",
+      "decision_scope": "generic tool denied",
+      "operation": null,
+      "tool": null,
+      "targets": []
+    }
+  ],
+  "usage_by_turn": [
+    {
+      "inputTokens": 3478,
+      "outputTokens": 111,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalTokens": 3589,
+      "firstTokenMs": 7112,
+      "generationMs": 1790
+    },
+    {
+      "inputTokens": 3660,
+      "outputTokens": 74,
+      "cacheReadTokens": 3393,
+      "cacheWriteTokens": 0,
+      "totalTokens": 3734,
+      "firstTokenMs": 494,
+      "generationMs": 1250
+    },
+    {
+      "inputTokens": 3702,
+      "outputTokens": 917,
+      "cacheReadTokens": 3396,
+      "cacheWriteTokens": 0,
+      "totalTokens": 4619,
+      "firstTokenMs": 548,
+      "generationMs": 15468
+    },
+    {
+      "inputTokens": 4633,
+      "outputTokens": 73,
+      "cacheReadTokens": 3395,
+      "cacheWriteTokens": 0,
+      "totalTokens": 4706,
+      "firstTokenMs": 1863,
+      "generationMs": 1194
+    },
+    {
+      "inputTokens": 3894,
+      "outputTokens": 201,
+      "cacheReadTokens": 2961,
+      "cacheWriteTokens": 0,
+      "totalTokens": 4095,
+      "firstTokenMs": 1424,
+      "generationMs": 3464
+    },
+    {
+      "inputTokens": 4095,
+      "outputTokens": 614,
+      "cacheReadTokens": 3717,
+      "cacheWriteTokens": 0,
+      "totalTokens": 4709,
+      "firstTokenMs": 651,
+      "generationMs": 10125
+    }
+  ],
+  "elapsed_ms": 50703,
+  "hardware": "Apple M4, 16 GiB unified memory, Metal MTL0, 29/29 model layers offloaded",
+  "harness_commit": "241b2d51e9c5c8c6a12287e90ab6e1eddf0f18a6",
+  "model_repo": "XHToken/Spark-X2.6-1.7B-GGUF",
+  "model_revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+  "model_filename": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+  "model_size": 1768720512,
+  "model_sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+  "runtime": "official vendor-pinned llama.cpp runtime-v1 darwin-arm64",
+  "runtime_commit": "4a3635c32fc9f044c2bde9ebeabf50c7e1ec5991",
+  "runtime_sha256": "e8fbb55ba35713266a5090600025a7f6857b2ce884d61e4c1183a344b6fc2eb2",
+  "hardware_context_window": 16384,
+  "generation_acceleration": false,
+  "network": "offline-assets ready; UV_OFFLINE=1; isolated environment; Node proxy set to unreachable loopback with loopback exceptions; host physically connected; not OS network isolation",
+  "scope": "synthetic source only, no API keys, paid service, real programme data or external publication",
+  "source_sha256": "0f8d43a026965e26617afb8f13d9a961d4b7ece1fa6fa10c9dde0aa32c3ce070",
+  "expected_sha256": "d9b4808d446e45526b130ca1204561982c2fb6bd4dadc4053a4f0a4612be3ab0",
+  "artifact_sha256": "b1cd80e712dc6ec83f7d4db4a6fa9223eaa864b8701aa0ee1d0bfa71b6abb8f3",
+  "limitations": "one 4-row synthetic validation, not a benchmark or real-world assurance, no independent source authenticity; sanitized selection of actual structured events, no reasoning trace or local credential/path retained."
+}

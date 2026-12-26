@@ -1,0 +1,5 @@
+case_id,indicator,report_value,source_a,source_b,unit,source_locator
+A01,Participants trained,102,102,,people,register-A/row-3
+A02,Participants reached,120,102,,people,register-B/row-7
+A03,Women-led businesses supported,16,,,businesses,missing-register
+A04,Verified referrals,50,50,55,referrals,register-C/row-2 and partner-C/row-8

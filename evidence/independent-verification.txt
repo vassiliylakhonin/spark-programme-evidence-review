@@ -1,0 +1,5 @@
+A01 MATCH CONSISTENT_SUPPLIED_EVIDENCE human_review=true
+A02 MISMATCH HOLD_FOR_REVIEW human_review=true
+A03 MISSING HOLD_FOR_REVIEW human_review=true
+A04 CONFLICT HOLD_FOR_REVIEW human_review=true
+PASS 4/4 predeclared outcomes; all source cells retained, 3 holds and 4 human review flags; actual artifact SHA256 b1cd80e712dc6ec83f7d4db4a6fa9223eaa864b8701aa0ee1d0bfa71b6abb8f3
